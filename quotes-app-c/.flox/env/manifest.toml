@@ -1,0 +1,25 @@
+schema-version = "1.19.0"
+
+[install]
+clang.pkg-path = "clang"
+gnumake.pkg-path = "gnumake"
+
+# The server links against libquotes, a shared library built from this
+# project. The Makefile sets a relative rpath, so the server finds the library
+# in $out/lib in every build mode.
+[build.quotes-app-c]
+version = "0.0.1"
+description = "Quotes app written in C with a shared library"
+command = """
+  make
+  make install PREFIX=$out
+"""
+
+[build.quotes-app-c-pure]
+version = "0.0.1"
+description = "Quotes app written in C with a shared library"
+command = """
+  make
+  make install PREFIX=$out SUFFIX="-pure"
+"""
+sandbox = "pure"

@@ -1,0 +1,227 @@
+{
+  "lockfile-version": 1,
+  "manifest": {
+    "schema-version": "1.19.0",
+    "install": {
+      "clang": {
+        "pkg-path": "clang"
+      },
+      "gnumake": {
+        "pkg-path": "gnumake"
+      }
+    },
+    "options": {},
+    "build": {
+      "quotes-app-c": {
+        "command": "  make\n  make install PREFIX=$out\n",
+        "version": "0.0.1",
+        "description": "Quotes app written in C with a shared library"
+      },
+      "quotes-app-c-pure": {
+        "command": "  make\n  make install PREFIX=$out SUFFIX=\"-pure\"\n",
+        "sandbox": "pure",
+        "version": "0.0.1",
+        "description": "Quotes app written in C with a shared library"
+      }
+    }
+  },
+  "packages": [
+    {
+      "attr_path": "clang",
+      "broken": false,
+      "derivation": "/nix/store/sxcph2xvpksmyw0ykxwqwdnai63n3zpk-clang-wrapper-21.1.8.drv",
+      "description": "C language family frontend for LLVM (wrapper script)",
+      "install_id": "clang",
+      "license": "[ NCSA, [ Apache-2.0 LLVM-exception ] ]",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+      "name": "clang-wrapper-21.1.8",
+      "pname": "clang",
+      "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+      "rev_count": 1143916,
+      "rev_date": "2026-12-16T22:32:21Z",
+      "scrape_date": "2026-12-18T05:53:25.634759Z",
+      "stabilities": [
+        "unstable",
+        "staging"
+      ],
+      "unfree": false,
+      "version": "21.1.8",
+      "outputs_to_install": [
+        "out",
+        "out"
+      ],
+      "outputs": {
+        "out": "/nix/store/d5z60i2kw1m1ma3ky1n8vd2gvv1bkaxw-clang-wrapper-21.1.8"
+      },
+      "system": "aarch64-darwin",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "clang",
+      "broken": false,
+      "derivation": "/nix/store/51w2z496lqgyi1gp3w70xy5wdklsvivi-clang-wrapper-21.1.8.drv",
+      "description": "C language family frontend for LLVM (wrapper script)",
+      "install_id": "clang",
+      "license": "[ NCSA, [ Apache-2.0 LLVM-exception ] ]",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+      "name": "clang-wrapper-21.1.8",
+      "pname": "clang",
+      "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+      "rev_count": 1143916,
+      "rev_date": "2026-12-16T22:32:21Z",
+      "scrape_date": "2026-12-18T06:23:53.809475Z",
+      "stabilities": [
+        "unstable",
+        "staging"
+      ],
+      "unfree": false,
+      "version": "21.1.8",
+      "outputs_to_install": [
+        "out",
+        "out"
+      ],
+      "outputs": {
+        "out": "/nix/store/c0b2p4rqgwipqsmlv8lfinz4m54namqx-clang-wrapper-21.1.8"
+      },
+      "system": "aarch64-linux",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "clang",
+      "broken": false,
+      "derivation": "/nix/store/n9grzpa6in43h1h48lgbz20wikdv42zb-clang-wrapper-21.1.8.drv",
+      "description": "C language family frontend for LLVM (wrapper script)",
+      "install_id": "clang",
+      "license": "[ NCSA, [ Apache-2.0 LLVM-exception ] ]",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+      "name": "clang-wrapper-21.1.8",
+      "pname": "clang",
+      "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+      "rev_count": 1143916,
+      "rev_date": "2026-12-16T22:32:21Z",
+      "scrape_date": "2026-12-18T06:57:00.568254Z",
+      "stabilities": [
+        "unstable",
+        "staging"
+      ],
+      "unfree": false,
+      "version": "21.1.8",
+      "outputs_to_install": [
+        "out",
+        "out"
+      ],
+      "outputs": {
+        "out": "/nix/store/2lpivvfc9izw43sgwivn6kxjail5c560-clang-wrapper-21.1.8"
+      },
+      "system": "x86_64-linux",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "gnumake",
+      "broken": false,
+      "derivation": "/nix/store/szi4py1h5z9qla57pvpk7bss1ni8py8c-gnumake-4.4.1.drv",
+      "description": "Tool to control the generation of non-source files from sources",
+      "install_id": "gnumake",
+      "license": "GPL-3.0-or-later",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+      "name": "gnumake-4.4.1",
+      "pname": "gnumake",
+      "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+      "rev_count": 1143916,
+      "rev_date": "2026-12-16T22:32:21Z",
+      "scrape_date": "2026-12-18T05:53:25.672481Z",
+      "stabilities": [
+        "unstable",
+        "staging"
+      ],
+      "unfree": false,
+      "version": "4.4.1",
+      "outputs_to_install": [
+        "man",
+        "out"
+      ],
+      "outputs": {
+        "doc": "/nix/store/7qfzjbxrfx1nr4dn86n36v75hqdd8729-gnumake-4.4.1-doc",
+        "info": "/nix/store/aph4niz64yyz3g6hsgrpi5n9pwn2wpqq-gnumake-4.4.1-info",
+        "man": "/nix/store/yi859frag0iv13rvscx3h70z3r4gfn1p-gnumake-4.4.1-man",
+        "out": "/nix/store/2d65xz6c914dvkgdh69ji8ycnfcl3lgs-gnumake-4.4.1"
+      },
+      "system": "aarch64-darwin",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "gnumake",
+      "broken": false,
+      "derivation": "/nix/store/32kxvcqjf7cycnb0xkqimynbhb5hkx47-gnumake-4.4.1.drv",
+      "description": "Tool to control the generation of non-source files from sources",
+      "install_id": "gnumake",
+      "license": "GPL-3.0-or-later",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+      "name": "gnumake-4.4.1",
+      "pname": "gnumake",
+      "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+      "rev_count": 1143916,
+      "rev_date": "2026-12-16T22:32:21Z",
+      "scrape_date": "2026-12-18T06:23:53.837188Z",
+      "stabilities": [
+        "unstable",
+        "staging"
+      ],
+      "unfree": false,
+      "version": "4.4.1",
+      "outputs_to_install": [
+        "man",
+        "out"
+      ],
+      "outputs": {
+        "debug": "/nix/store/glsi00mcy63i1q4mpsm6jxyld85xmjkq-gnumake-4.4.1-debug",
+        "doc": "/nix/store/55kxkspf56bmnyjn595wqcpyb7983njb-gnumake-4.4.1-doc",
+        "info": "/nix/store/kkzcand0fvzgb8krhp9dhai5959kxfzv-gnumake-4.4.1-info",
+        "man": "/nix/store/znni7fs6bivrn6yf2hqgrgd5sqw9minq-gnumake-4.4.1-man",
+        "out": "/nix/store/5wwna908xhgslsgaccfpq3mlhgq1m9ws-gnumake-4.4.1"
+      },
+      "system": "aarch64-linux",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "gnumake",
+      "broken": false,
+      "derivation": "/nix/store/2d6nq1nqxmgx4cvbdcxy2kpljnsscyr3-gnumake-4.4.1.drv",
+      "description": "Tool to control the generation of non-source files from sources",
+      "install_id": "gnumake",
+      "license": "GPL-3.0-or-later",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+      "name": "gnumake-4.4.1",
+      "pname": "gnumake",
+      "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+      "rev_count": 1143916,
+      "rev_date": "2026-12-16T22:32:21Z",
+      "scrape_date": "2026-12-18T06:57:00.594464Z",
+      "stabilities": [
+        "unstable",
+        "staging"
+      ],
+      "unfree": false,
+      "version": "4.4.1",
+      "outputs_to_install": [
+        "man",
+        "out"
+      ],
+      "outputs": {
+        "debug": "/nix/store/h044azz6bsh1ccbih8ly05ns9mv21hwg-gnumake-4.4.1-debug",
+        "doc": "/nix/store/frmnv6phxfvg6qb3zhcq0pz8hnnzdzlz-gnumake-4.4.1-doc",
+        "info": "/nix/store/a8l2d0zasll562ah1f6abk3v0bwl42hq-gnumake-4.4.1-info",
+        "man": "/nix/store/a5iy13zjjkyjrjc9d3g78ac2zalsqyfn-gnumake-4.4.1-man",
+        "out": "/nix/store/bzxfmabghc2vxzilkk9qwhd609l2vn4y-gnumake-4.4.1"
+      },
+      "system": "x86_64-linux",
+      "group": "toplevel",
+      "priority": 5
+    }
+  ]
+}

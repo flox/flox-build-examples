@@ -4,6 +4,7 @@ A collection of examples and tests for using Flox [manifest builds](https://flox
 
 # Supported Languages
 
+* C (with a shared library)
 * C++
 * Go
 * JVM (kotlin)

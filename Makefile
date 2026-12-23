@@ -3,6 +3,9 @@
 test:
 	./test.sh
 
+c:
+	./test.sh quotes-app-c
+
 cpp:
 	./test.sh quotes-app-cpp
 
